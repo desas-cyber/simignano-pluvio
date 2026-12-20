@@ -1,15 +1,15 @@
 {
-  "timestamp": "2026-12-20T08:24:52.085Z",
-  "data_aggiornamento": "20/12 09.00",
+  "timestamp": "2026-12-20T14:54:31.004Z",
+  "data_aggiornamento": "20/12 15.30",
   "dati": [
     {
       "nome_stazione": "Simignano (RADIO)",
-      "precipitazioni_1h": "4.8",
-      "precipitazioni_3h": "8.2",
-      "precipitazioni_6h": "8.6",
-      "precipitazioni_12h": "14.4",
-      "precipitazioni_24h": "16.4",
-      "ultimi_dati": "20/12 09.00"
+      "precipitazioni_1h": "0.8",
+      "precipitazioni_3h": "3.6",
+      "precipitazioni_6h": "24.5",
+      "precipitazioni_12h": "39.6",
+      "precipitazioni_24h": "47.6",
+      "ultimi_dati": "20/12 15.30"
     }
   ]
 }
